@@ -19,6 +19,7 @@
 - [ ] Demo
 - [ ] Responsive
 - [ ] Syntax Highlighting
+- [ ] Final cleanup
 
 ## Backlog
 
