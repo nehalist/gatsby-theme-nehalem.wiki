@@ -17,7 +17,7 @@
 - [ ] *Support modal?*
 - [ ] Logo Component
 - [ ] Demo
-
+- [ ] Responsive
 
 ## Backlog
 
