@@ -18,7 +18,7 @@
 - [ ] Logo Component
 - [ ] Demo
 - [ ] Responsive
-- [ ] Syntax Highlighting
+- [x] Syntax Highlighting
 - [ ] Final cleanup
 
 ## Backlog
