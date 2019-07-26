@@ -18,6 +18,7 @@
 - [ ] Logo Component
 - [ ] Demo
 - [ ] Responsive
+- [ ] Syntax Highlighting
 
 ## Backlog
 
