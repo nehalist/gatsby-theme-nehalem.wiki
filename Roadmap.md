@@ -2,15 +2,16 @@
 
 - [ ] Templates:
   - [ ] Posts
-  - [ ] Post
+  - [x] Post
   - [ ] Page
+  - [ ] Tag
   - [ ] Post Archive
   - [ ] Tag Archive
   - [ ] 404
 - [ ] Posts / Home
   - [ ] Sidebar
   - [ ] Tags
-- [ ] Post: Comment Placeholder
+- [x] Post: Comment Placeholder
 - [ ] Search
 - [ ] SEO
 - [ ] Documentation
