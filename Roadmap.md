@@ -14,7 +14,7 @@
 - [ ] Search
 - [ ] SEO
 - [ ] Documentation
-- [ ] ~~*Support modal?*~~
+- [x] ~~*Support modal?*~~
 - [ ] Logo Component
 - [ ] Demo
 - [ ] Responsive
