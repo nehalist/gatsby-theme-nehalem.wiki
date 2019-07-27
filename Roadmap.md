@@ -20,6 +20,7 @@
 - [ ] Responsive
 - [x] Syntax Highlighting
 - [ ] Final cleanup
+- [ ] Badges
 
 ## Backlog
 
