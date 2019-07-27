@@ -9,18 +9,19 @@
   - [ ] 404
 - [ ] Posts / Home
   - [ ] Sidebar
-  - [ ] *Tags?*
+  - [ ] Tags
 - [ ] Post: Comment Placeholder
 - [ ] Search
 - [ ] SEO
 - [ ] Documentation
-- [ ] *Support modal?*
+- [ ] ~~*Support modal?*~~
 - [ ] Logo Component
 - [ ] Demo
 - [ ] Responsive
 - [x] Syntax Highlighting
 - [ ] Final cleanup
 - [ ] Badges
+- [ ] Lighthouse, etc.
 
 ## Backlog
 
