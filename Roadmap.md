@@ -12,7 +12,7 @@
   - [x] Sidebar
   - [x] Tags
 - [x] Post: Comment Placeholder
-- [ ] Search
+- [x] Search
 - [ ] SEO
 - [ ] Documentation
 - [x] ~~*Support modal?*~~
