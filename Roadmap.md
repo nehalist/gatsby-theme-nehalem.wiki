@@ -6,7 +6,7 @@
   - [x] Page
   - [x] Tag
   - [x] Post Archive
-  - [ ] Tag Archive
+  - [x] Tag Archive
   - [ ] 404
 - [x] Posts / Home
   - [x] Sidebar
