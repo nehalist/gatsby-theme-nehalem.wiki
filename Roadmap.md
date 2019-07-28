@@ -5,7 +5,7 @@
   - [x] Post
   - [ ] Page
   - [ ] Tag
-  - [ ] Post Archive
+  - [x] Post Archive
   - [ ] Tag Archive
   - [ ] 404
 - [x] Posts / Home
