@@ -10,7 +10,7 @@
   - [ ] 404
 - [ ] Posts / Home
   - [ ] Sidebar
-  - [ ] Tags
+  - [x] Tags
 - [x] Post: Comment Placeholder
 - [ ] Search
 - [ ] SEO
