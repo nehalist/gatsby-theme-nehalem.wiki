@@ -8,15 +8,15 @@
   - [ ] Post Archive
   - [ ] Tag Archive
   - [ ] 404
-- [ ] Posts / Home
-  - [ ] Sidebar
+- [x] Posts / Home
+  - [x] Sidebar
   - [x] Tags
 - [x] Post: Comment Placeholder
 - [ ] Search
 - [ ] SEO
 - [ ] Documentation
 - [x] ~~*Support modal?*~~
-- [ ] Logo Component
+- [x] Logo Component
 - [ ] Demo
 - [ ] Responsive
 - [x] Syntax Highlighting
