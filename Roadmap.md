@@ -1,13 +1,13 @@
 ## `1.0.0`
 
-- [ ] Templates:
+- [x] Templates:
   - [x] Posts
   - [x] Post
   - [x] Page
   - [x] Tag
   - [x] Post Archive
   - [x] Tag Archive
-  - [ ] 404
+  - [x] 404
 - [x] Posts / Home
   - [x] Sidebar
   - [x] Tags
