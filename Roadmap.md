@@ -4,7 +4,7 @@
   - [x] Posts
   - [x] Post
   - [x] Page
-  - [ ] Tag
+  - [x] Tag
   - [x] Post Archive
   - [ ] Tag Archive
   - [ ] 404
