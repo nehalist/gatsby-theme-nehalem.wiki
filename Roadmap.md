@@ -1,7 +1,7 @@
 ## `1.0.0`
 
 - [ ] Templates:
-  - [ ] Posts
+  - [x] Posts
   - [x] Post
   - [ ] Page
   - [ ] Tag
