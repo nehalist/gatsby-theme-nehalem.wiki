@@ -3,7 +3,7 @@
 - [ ] Templates:
   - [x] Posts
   - [x] Post
-  - [ ] Page
+  - [x] Page
   - [ ] Tag
   - [x] Post Archive
   - [ ] Tag Archive
