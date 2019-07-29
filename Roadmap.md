@@ -13,7 +13,7 @@
   - [x] Tags
 - [x] Post: Comment Placeholder
 - [x] Search
-- [ ] SEO
+- [x] SEO
 - [ ] Documentation
 - [x] ~~*Support modal?*~~
 - [x] Logo Component
