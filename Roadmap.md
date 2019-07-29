@@ -14,16 +14,22 @@
 - [x] Post: Comment Placeholder
 - [x] Search
 - [x] SEO
-- [ ] Documentation
 - [x] ~~*Support modal?*~~
 - [x] Logo Component
-- [ ] Demo
 - [x] Responsive
 - [x] Syntax Highlighting
 - [x] Final cleanup
-- [ ] Badges
 - [x] Lighthouse, etc.
 - [x] Bootstrap
+
+### Release!
+
+- [ ] Git Release
+- [ ] NPM Release
+- [ ] `theme/readme.md`
+- [ ] `readme.md`
+- [ ] Documentation
+- [ ] Demo
 
 ## Backlog
 
