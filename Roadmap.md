@@ -18,12 +18,12 @@
 - [x] ~~*Support modal?*~~
 - [x] Logo Component
 - [ ] Demo
-- [ ] Responsive
+- [x] Responsive
 - [x] Syntax Highlighting
-- [ ] Final cleanup
+- [x] Final cleanup
 - [ ] Badges
-- [ ] Lighthouse, etc.
-- [ ] Bootstrap
+- [x] Lighthouse, etc.
+- [x] Bootstrap
 
 ## Backlog
 
