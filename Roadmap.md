@@ -27,5 +27,5 @@
 ## Backlog
 
 - [ ] Multi Provider Support (Ghost, Markdown, WordPress, ...)
-- [ ] Change to grid
+- [x] Change to grid
 - [ ] Add tag slug by API
