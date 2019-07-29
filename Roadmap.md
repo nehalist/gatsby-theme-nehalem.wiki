@@ -23,6 +23,7 @@
 - [ ] Final cleanup
 - [ ] Badges
 - [ ] Lighthouse, etc.
+- [ ] Bootstrap
 
 ## Backlog
 
