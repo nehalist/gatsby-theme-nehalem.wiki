@@ -24,12 +24,13 @@
 
 ### Release!
 
-- [ ] Git Release
-- [ ] NPM Release
+- [ ] Documentation
 - [ ] `theme/readme.md`
 - [ ] `readme.md`
-- [ ] Documentation
+- [ ] Test install
 - [ ] Demo
+- [ ] NPM Release
+- [ ] Git Release
 
 ## Backlog
 
