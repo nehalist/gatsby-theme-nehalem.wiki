@@ -22,16 +22,6 @@
 - [x] Lighthouse, etc.
 - [x] Bootstrap
 
-### Release!
-
-- [ ] Documentation
-- [ ] `theme/readme.md`
-- [ ] `readme.md`
-- [ ] Test install
-- [ ] Demo
-- [ ] NPM Release
-- [ ] Git Release
-
 ## Backlog
 
 - [ ] Multi Provider Support (Ghost, Markdown, WordPress, ...)
